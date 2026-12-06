@@ -1,4 +1,4 @@
-# Xiangyu Zhou â€” academic website
+# Xiangyu Zhou — academic website
 
 Personal academic homepage: <https://xiangyuzhou.com/>.
 
@@ -12,7 +12,7 @@ styles.css    Typography, colours, responsive and print layouts
 favicon.svg   XZ monogram
 robots.txt    Crawler instructions and sitemap location
 sitemap.xml   Canonical page URL
-CNAME         Existing custom domain â€” preserve this file and its content
+CNAME         Existing custom domain — preserve this file and its content
 README.md     Maintenance instructions
 ```
 
